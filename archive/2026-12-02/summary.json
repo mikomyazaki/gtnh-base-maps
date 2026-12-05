@@ -1,0 +1,25 @@
+{
+ "source": "2026-12-02-00-02-06.zip",
+ "changes": [
+  355,
+  88,
+  5
+ ],
+ "fluid_nets": 29,
+ "cable_nets": 43,
+ "open_ends": {
+  "fluid": 8,
+  "cable": 1,
+  "item": 1
+ },
+ "half_joins": {
+  "fluid": 0,
+  "cable": 0,
+  "item": 0
+ },
+ "day_changes": [
+  355,
+  88,
+  5
+ ]
+}
