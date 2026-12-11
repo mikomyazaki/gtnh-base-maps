@@ -1,0 +1,28 @@
+{
+ "source": "2026-12-08-14-58-53.zip",
+ "changes": [
+  0,
+  0,
+  0
+ ],
+ "compared_with": "2026-12-08-14-43-52.zip",
+ "day_changes": [
+  27,
+  1,
+  0
+ ],
+ "fuel_in_pipe_litres": 6344304,
+ "day_compared_with": "2026-12-07-23-34-44.zip",
+ "fluid_nets": 28,
+ "cable_nets": 46,
+ "open_ends": {
+  "fluid": 7,
+  "cable": 0,
+  "item": 1
+ },
+ "half_joins": {
+  "fluid": 0,
+  "cable": 0,
+  "item": 0
+ }
+}
